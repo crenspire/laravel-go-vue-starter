@@ -3,15 +3,18 @@
 <!-- crenspire:header -->
 ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Inertia 3](https://img.shields.io/badge/Inertia-3-9553e9) ![Vue](https://img.shields.io/badge/Vue-3-42b883) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000) ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-38bdf8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
-A starter kit for [Laravel Go](https://laravel.com/go) with Vue, Inertia, and shadcn/ui. Log in, registration, two-factor authentication, an admin panel with roles and permissions, an activity log, API tokens, avatars, backups, and a debug dashboard work out of the box. They're built on [crenspire's Laravel Go packages](#packages), so everything the kit does, your own code can do the same way.
+A starter kit for [Laravel Go](https://laravel.com/go) with Vue, Inertia, and shadcn/ui. Log in, registration, two-factor authentication, an admin panel with roles and permissions, an activity log, API tokens, avatars, backups, a debug dashboard, and a debug toolbar work out of the box. They're built on [crenspire's Laravel Go packages](#packages), so everything the kit does, your own code can do the same way.
 
 **Other versions:** [laravel-go-react-starter](https://github.com/crenspire/laravel-go-react-starter), [laravel-rust-react-starter](https://github.com/crenspire/laravel-rust-react-starter), [laravel-rust-vue-starter](https://github.com/crenspire/laravel-rust-vue-starter).
+
+![The admin panel's users page](docs/screenshots/admin-users.png)
 
 > [!NOTE]
 > Laravel Go is in beta (0.x). This kit targets Laravel Go 0.3, and may change with the framework.
 
 ## Contents
 
+- [Screenshots](#screenshots)
 - [What's included](#whats-included)
 - [Getting started](#getting-started)
 - [Roles and permissions](#roles-and-permissions)
@@ -21,6 +24,19 @@ A starter kit for [Laravel Go](https://laravel.com/go) with Vue, Inertia, and sh
 - [Testing](#testing)
 - [Going to production](#going-to-production)
 - [License](#license)
+
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Welcome page](docs/screenshots/welcome.png) | ![Log in](docs/screenshots/login.png) |
+| Welcome page | Log in |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Users in the admin panel](docs/screenshots/admin-users.png) |
+| Dashboard | Users, with search, role filter, and impersonation |
+| ![Editing a role's permissions](docs/screenshots/admin-roles.png) | ![The activity log in dark mode](docs/screenshots/activity-dark.png) |
+| A role's permissions | The activity log, in dark mode |
+| ![Profile settings in dark mode](docs/screenshots/profile-dark.png) | ![The debug toolbar's Queries tab](docs/screenshots/debugbar.png) |
+| Profile settings, in dark mode | The debug toolbar, flagging a likely N+1 query |
 
 ## What's included
 
