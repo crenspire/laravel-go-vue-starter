@@ -6,6 +6,7 @@ import (
 	"github.com/crenspire/laravel-go-activitylog"
 	"github.com/crenspire/laravel-go-apitoken"
 	"github.com/crenspire/laravel-go-backup"
+	"github.com/crenspire/laravel-go-debugbar"
 	"github.com/crenspire/laravel-go-honeypot"
 	"github.com/crenspire/laravel-go-impersonate"
 	"github.com/crenspire/laravel-go-insight"
@@ -46,8 +47,9 @@ func Options() laravel.Options {
 			Health:   "/up",
 		},
 		Middleware: func(m *laravel.Middleware, cfg *config.Config) {
-			// impersonate.Middleware must run right after auth.Session.
-			m.Web.Append(auth.Session[models.User]{}, impersonate.Middleware[models.User]{})
+			// impersonate.Middleware must run right after auth.Session. The
+			// debugbar's RecordUser then shows the user the request acts as.
+			m.Web.Append(auth.Session[models.User]{}, impersonate.Middleware[models.User]{}, debugbar.RecordUser[models.User]{})
 
 			m.Web.Append(inertia.Middleware{
 				Share:          share,
@@ -139,7 +141,13 @@ func Packages() []laravel.Package {
 
 		insight.New(func(cfg *insight.Config) {
 			cfg.Gate = insight.Ability(permission.Can[models.User](models.PermissionInsightView))
+			// The debugbar's toolbar reads its data from /_debugbar.
+			cfg.IgnorePaths = append(cfg.IgnorePaths, "/_debugbar/*")
 		}),
+
+		// The debug toolbar at the bottom of each page, on while APP_DEBUG is
+		// true outside production.
+		debugbar.New(),
 
 		backup.New(),
 

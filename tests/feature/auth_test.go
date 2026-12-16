@@ -87,7 +87,7 @@ func TestUsersCanResetTheirPassword(t *testing.T) {
 	link, _ := url.Parse(sent[0].Mailable.URL)
 	token := strings.TrimPrefix(link.Path, "/reset-password/")
 
-	client.Get("/reset-password/"+token+"?email="+url.QueryEscape(user.Email)).
+	client.Get("/reset-password/" + token + "?email=" + url.QueryEscape(user.Email)).
 		AssertOK().
 		AssertInertia("auth/reset-password")
 

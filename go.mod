@@ -8,6 +8,7 @@ require (
 	github.com/crenspire/laravel-go-activitylog v0.0.0-20261216100947-5edd7d5b9843
 	github.com/crenspire/laravel-go-apitoken v0.0.0-20261216101109-59265dbf2b3f
 	github.com/crenspire/laravel-go-backup v0.0.0-20261216101122-dc578b487cbd
+	github.com/crenspire/laravel-go-debugbar v0.0.0-20261216134355-9e2d1b738dde
 	github.com/crenspire/laravel-go-honeypot v0.0.0-20261216101203-608fdb215ba1
 	github.com/crenspire/laravel-go-impersonate v0.0.0-20261216101216-0416d7e40d3f
 	github.com/crenspire/laravel-go-insight v0.0.0-20261216101229-4bc005562d00

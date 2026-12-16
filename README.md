@@ -47,6 +47,7 @@ A starter kit for [Laravel Go](https://laravel.com/go) with Vue, Inertia, and sh
 | Application settings: site name, registration on or off, announcement banner | `/admin/settings` | [laravel-go-settings](https://github.com/crenspire/laravel-go-settings) |
 | Backups of the database and files, on demand and nightly | `/admin/backups` | [laravel-go-backup](https://github.com/crenspire/laravel-go-backup) |
 | Debug dashboard: requests, queries, errors, jobs, mail | `/insight` | [laravel-go-insight](https://github.com/crenspire/laravel-go-insight) |
+| Debug toolbar on every page: queries, timeline, session, user, Inertia props, mail | Bottom of each page, while `APP_DEBUG=true` | [laravel-go-debugbar](https://github.com/crenspire/laravel-go-debugbar) |
 | Sitemap | `/sitemap.xml` | [laravel-go-sitemap](https://github.com/crenspire/laravel-go-sitemap) |
 
 The admin menu only shows the pages a user has permission for, and every admin route checks the same permissions on the server.
@@ -82,6 +83,7 @@ If the repository is marked as a template, you can instead click **Use this temp
 
 ```shell
 cp .env.example .env
+touch storage/database.sqlite
 go mod tidy
 npm install
 go run . key:generate
@@ -114,6 +116,8 @@ The packages read these settings from `.env`. Each has a working default, so you
 | `BACKUP_SCHEDULE_RUN`, `BACKUP_SCHEDULE_CLEAN` | Turn the nightly backup and cleanup on or off |
 | `HONEYPOT_ENABLED` | Spam protection on guest forms |
 | `INSIGHT_ENABLED` | The `/insight` debug dashboard |
+| `DEBUGBAR_ENABLED` | The debug toolbar; unset, it is on while `APP_DEBUG` is `true` outside production |
+| `DEBUGBAR_EDITOR` | The editor that the toolbar's file links open in, such as `vscode` or `cursor` |
 | `SETTINGS_CACHE_ENABLED` | Cache the application settings |
 
 ## Roles and permissions
@@ -148,7 +152,7 @@ To create the roles and permissions in production without the demo users, run `g
 
 ## Packages
 
-The kit uses 11 of crenspire's Laravel Go packages. Each repository has its own documentation.
+The kit uses 12 of crenspire's Laravel Go packages. Each repository has its own documentation.
 
 | Package | What the kit uses it for |
 | --- | --- |
@@ -161,6 +165,7 @@ The kit uses 11 of crenspire's Laravel Go packages. Each repository has its own 
 | [laravel-go-apitoken](https://github.com/crenspire/laravel-go-apitoken) | Personal API tokens |
 | [laravel-go-honeypot](https://github.com/crenspire/laravel-go-honeypot) | Spam protection on guest forms |
 | [laravel-go-insight](https://github.com/crenspire/laravel-go-insight) | The debug dashboard |
+| [laravel-go-debugbar](https://github.com/crenspire/laravel-go-debugbar) | The debug toolbar at the bottom of each page |
 | [laravel-go-backup](https://github.com/crenspire/laravel-go-backup) | Database and file backups |
 | [laravel-go-sitemap](https://github.com/crenspire/laravel-go-sitemap) | `/sitemap.xml` |
 

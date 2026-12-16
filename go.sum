@@ -14,6 +14,8 @@ github.com/crenspire/laravel-go-apitoken v0.0.0-20261216101109-59265dbf2b3f h1:c
 github.com/crenspire/laravel-go-apitoken v0.0.0-20261216101109-59265dbf2b3f/go.mod h1:9nZds3Lrf4Soiy61I9Sp1rU8lxQDakJCmX5YkeZkqm0=
 github.com/crenspire/laravel-go-backup v0.0.0-20261216101122-dc578b487cbd h1:LNKQ4QP4h+FGhAKHuiTOLnme991s904yaGKywb28Dk4=
 github.com/crenspire/laravel-go-backup v0.0.0-20261216101122-dc578b487cbd/go.mod h1:3IPUoZZc5jbWc+/IVkXvlI4JWWR541Lrwdm0/LqHcCI=
+github.com/crenspire/laravel-go-debugbar v0.0.0-20261216134355-9e2d1b738dde h1:BdpBFNism7GMoQKnm+L2OShjldObdKRf0KwiW1t6v8o=
+github.com/crenspire/laravel-go-debugbar v0.0.0-20261216134355-9e2d1b738dde/go.mod h1:O0GT8s+f2Oco2LUsSFGePmIE7uce+OMz7RpNs3NlI08=
 github.com/crenspire/laravel-go-honeypot v0.0.0-20261216101203-608fdb215ba1 h1:bqxNXO7YYzjL4h9yi6b6NryxpQ12u11OQetoXQhiVW8=
 github.com/crenspire/laravel-go-honeypot v0.0.0-20261216101203-608fdb215ba1/go.mod h1:0QFg59oF9oSrCcJr1XqPtYOGJmGrxJDwrt3RX3jHJcs=
 github.com/crenspire/laravel-go-impersonate v0.0.0-20261216101216-0416d7e40d3f h1:B2Y6jkNqx8a33MqyhR9biyEUpgGTnoXFy2CNuQpz4qA=
